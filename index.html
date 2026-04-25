@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogiLoc Immo - Solutions Immobilières Complètes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.svg" alt="LogiLoc Imo" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#activites" class="nav-link">Activités</a></li>
+                <li><a href="#biens" class="nav-link">Biens</a></li>
+                <li><a href="#reservation" class="nav-link">Réservation</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Mode sombre">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="login.html" class="btn btn-outline">Connexion</a>
+                <button class="btn btn-primary">Réserver</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-carousel">
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1920&q=80');"></div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1920&q=80');"></div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1920&q=80');"></div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1920&q=80');"></div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1920&q=80');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">Expert en Solutions Immobilières</div>
+                <h1 class="hero-title">LogiLoc Immo</h1>
+                <h2 class="hero-subtitle">Votre Partenaire Immobilier de Confiance</h2>
+                <p class="hero-description">
+                    Location, transaction, syndic, évaluation et promotion immobilière. 
+                    Des solutions complètes pour tous vos projets immobiliers.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Biens gérés</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Années d'expérience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Clients satisfaits</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#reservation" class="btn btn-primary btn-large">
+                        <i class="fas fa-calendar-check"></i>
+                        Réserver maintenant
+                    </a>
+                    <a href="#services" class="btn btn-outline btn-large">
+                        <i class="fas fa-th-large"></i>
+                        Découvrir nos services
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <div class="card-header">
+                        <i class="fas fa-building"></i>
+                        <h3>Gestion Complète</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Location meublée</li>
+                            <li><i class="fas fa-check"></i> Transaction immobilière</li>
+                            <li><i class="fas fa-check"></i> Syndic de copropriété</li>
+                            <li><i class="fas fa-check"></i> Évaluation professionnelle</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Services Premium</h2>
+                <p>Des solutions immobilières adaptées à tous vos besoins</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card featured">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=80" alt="Location d'Appartements Meublés">
+                    </div>
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="service-badge">Service Principal</div>
+                    <h3>Location d'Appartements Meublés</h3>
+                    <p>
+                        Courte, moyenne et longue durée. Des appartements entièrement meublés 
+                        et équipés pour un confort optimal.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-wifi"></i> Internet haut débit inclus</li>
+                        <li><i class="fas fa-tv"></i> Équipements multimédia</li>
+                        <li><i class="fas fa-broom"></i> Entretien régulier</li>
+                        <li><i class="fas fa-shield-alt"></i> Assurance habitation</li>
+                    </ul>
+                    <button class="btn btn-primary service-btn" data-service="location" data-action="demande">
+                        <i class="fas fa-arrow-right"></i>
+                        Faire une demande
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="Transaction Immobilière">
+                    </div>
+                    <div class="service-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Transaction Immobilière</h3>
+                    <p>
+                        Achat, vente et location de biens immobiliers avec accompagnement 
+                        personnalisé à chaque étape.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-search"></i> Recherche de biens</li>
+                        <li><i class="fas fa-file-contract"></i> Négociation</li>
+                        <li><i class="fas fa-gavel"></i> Support légal</li>
+                    </ul>
+                    <button class="btn btn-outline service-btn" data-service="transaction" data-action="demande">
+                        <i class="fas fa-arrow-right"></i>
+                        Faire une demande
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Syndic de Copropriété">
+                    </div>
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Syndic de Copropriété</h3>
+                    <p>
+                        Gestion professionnelle des copropriétés avec suivi administratif 
+                        et technique complet.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-clipboard-list"></i> Gestion administrative</li>
+                        <li><i class="fas fa-tools"></i> Maintenance technique</li>
+                        <li><i class="fas fa-coins"></i> Gestion financière</li>
+                    </ul>
+                    <button class="btn btn-outline service-btn" data-service="syndic" data-action="demande">
+                        <i class="fas fa-arrow-right"></i>
+                        Faire une demande
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&q=80" alt="Évaluation Immobilière">
+                    </div>
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Évaluation Immobilière</h3>
+                    <p>
+                        Estimations professionnelles et précises de la valeur de vos 
+                        biens immobiliers.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-calculator"></i> Évaluation précise</li>
+                        <li><i class="fas fa-file-alt"></i> Rapport détaillé</li>
+                        <li><i class="fas fa-certificate"></i> Certificat de valeur</li>
+                    </ul>
+                    <button class="btn btn-outline service-btn" data-service="evaluation" data-action="demande">
+                        <i class="fas fa-arrow-right"></i>
+                        Faire une demande
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" alt="Aménagement & Promotion">
+                    </div>
+                    <div class="service-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Aménagement & Promotion</h3>
+                    <p>
+                        Projets d'aménagement et promotion immobilière avec expertise 
+                        en développement durable.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-drafting-compass"></i> Conception</li>
+                        <li><i class="fas fa-hard-hat"></i> Réalisation</li>
+                        <li><i class="fas fa-leaf"></i> Éco-construction</li>
+                    </ul>
+                    <button class="btn btn-outline service-btn" data-service="promotion" data-action="demande">
+                        <i class="fas fa-arrow-right"></i>
+                        Faire une demande
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600&q=80" alt="Conciergerie & Services">
+                    </div>
+                    <div class="service-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Conciergerie & Services</h3>
+                    <p>
+                        Services annexes premium pour un confort de vie optimal 
+                        dans nos résidences.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-key"></i> Accueil 24/7</li>
+                        <li><i class="fas fa-car"></i> Parking sécurisé</li>
+                        <li><i class="fas fa-dumbbell"></i> Espace fitness</li>
+                    </ul>
+                    <button class="btn btn-outline service-btn" data-service="conciergerie" data-action="demande">
+                        <i class="fas fa-arrow-right"></i>
+                        Faire une demande
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activités Section -->
+    <section id="activites" class="activities-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Pôles d'Activités</h2>
+                <p>Une expertise complète au service de vos projets immobiliers</p>
+            </div>
+            
+            <div class="activities-tabs">
+                <div class="tab-nav">
+                    <button class="tab-btn active" data-tab="principales">Activités Principales</button>
+                    <button class="tab-btn" data-tab="complementaires">Services Complémentaires</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div class="tab-pane active" id="principales">
+                        <div class="activities-grid">
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&q=80" alt="Location Meublée">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-bed"></i>
+                                </div>
+                                <h3>Location Meublée</h3>
+                                <p>
+                                    Solutions de location meublée pour courte, moyenne et longue durée. 
+                                    Appartements modernes et entièrement équipés.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-home"></i> 200+ appartements</span>
+                                    <span><i class="fas fa-star"></i> 4.8/5 satisfaction</span>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="Transaction Immobilière">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h3>Transaction Immobilière</h3>
+                                <p>
+                                    Achat, vente et location avec accompagnement personnalisé. 
+                                    Expertise dans tous types de biens immobiliers.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-chart-line"></i> 150+ transactions/an</span>
+                                    <span><i class="fas fa-clock"></i> Service rapide</span>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Syndic de Copropriété">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <h3>Syndic de Copropriété</h3>
+                                <p>
+                                    Gestion complète des copropriétés avec suivi administratif, 
+                                    technique et financier professionnel.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-users"></i> 50+ copropriétés</span>
+                                    <span><i class="fas fa-shield-alt"></i> Garantie de service</span>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&q=80" alt="Évaluation Immobilière">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-calculator"></i>
+                                </div>
+                                <h3>Évaluation Immobilière</h3>
+                                <p>
+                                    Estimations précises et certificats de valeur pour tous types 
+                                    de biens immobiliers résidentiels et commerciaux.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-file-invoice"></i> 300+ évaluations/an</span>
+                                    <span><i class="fas fa-certificate"></i> Certifié professionnel</span>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" alt="Promotion Immobilière">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-city"></i>
+                                </div>
+                                <h3>Promotion Immobilière</h3>
+                                <p>
+                                    Développement et promotion de projets immobiliers avec 
+                                    focus sur la qualité et la durabilité.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-hard-hat"></i> 10+ projets réalisés</span>
+                                    <span><i class="fas fa-award"></i> Labels qualité</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="complementaires">
+                        <div class="activities-grid">
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600&q=80" alt="Conciergerie">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-concierge-bell"></i>
+                                </div>
+                                <h3>Conciergerie</h3>
+                                <p>
+                                    Services de conciergerie premium pour nos résidents : 
+                                    accueil, maintenance, réservations et assistance 24/7.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-phone"></i> Disponible 24/7</span>
+                                    <span><i class="fas fa-thumbs-up"></i> Service premium</span>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80" alt="Courtage en Financement">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-piggy-bank"></i>
+                                </div>
+                                <h3>Courtage en Financement</h3>
+                                <p>
+                                    Aide à l'obtention de financements immobiliers avec nos 
+                                    partenaires bancaires pour vos projets d'acquisition.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-percentage"></i> Meilleurs taux</span>
+                                    <span><i class="fas fa-handshake"></i> 15+ partenaires</span>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80" alt="Maintenance Technique">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-tools"></i>
+                                </div>
+                                <h3>Maintenance Technique</h3>
+                                <p>
+                                    Service de maintenance et réparation pour tous types 
+                                    d'équipements et installations immobilières.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-wrench"></i> Intervention rapide</span>
+                                    <span><i class="fas fa-check-circle"></i> Garantie qualité</span>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-card">
+                                <div class="activity-image">
+                                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="Gestion Locative">
+                                </div>
+                                <div class="activity-icon">
+                                    <i class="fas fa-clipboard-check"></i>
+                                </div>
+                                <h3>Gestion Locative</h3>
+                                <p>
+                                    Service complet de gestion locative pour propriétaires : 
+                                    recherche de locataires, encaissement loyers, suivi.
+                                </p>
+                                <div class="activity-stats">
+                                    <span><i class="fas fa-home"></i> 100+ biens gérés</span>
+                                    <span><i class="fas fa-coins"></i> Rentabilité optimisée</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biens Disponibles Section -->
+    <section id="biens" class="biens-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Biens Meublés Disponibles</h2>
+                <p>Découvrez notre sélection d'appartements meublés disponibles à la location</p>
+            </div>
+            
+            <div class="biens-filters">
+                <div class="filter-group">
+                    <label>Type de bien</label>
+                    <select class="filter-select" id="filter-type">
+                        <option value="all">Tous les types</option>
+                        <option value="studio">Studio</option>
+                        <option value="f1">T1</option>
+                        <option value="f2">T2</option>
+                        <option value="f3">T3</option>
+                        <option value="f4+">T4 et plus</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Budget max (CFA)</label>
+                    <select class="filter-select" id="filter-budget">
+                        <option value="all">Tous les prix</option>
+                        <option value="100000">Jusqu'à 100 000 CFA</option>
+                        <option value="150000">Jusqu'à 150 000 CFA</option>
+                        <option value="200000">Jusqu'à 200 000 CFA</option>
+                        <option value="300000">Jusqu'à 300 000 CFA</option>
+                        <option value="500000">Plus de 300 000 CFA</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Zone</label>
+                    <select class="filter-select" id="filter-zone">
+                        <option value="all">Toutes les zones</option>
+                        <option value="centre-ville">Centre-ville Lomé</option>
+                        <option value="quartier-affaires">Quartier des Affaires</option>
+                        <option value="residentiel">Zone résidentielle</option>
+                        <option value="banlieue">Banlieue de Lomé</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="biens-grid" id="biens-grid">
+                <!-- Les biens seront chargés dynamiquement via JavaScript -->
+            </div>
+            
+            <div class="biens-empty" id="biens-empty" style="display: none;">
+                <i class="fas fa-search"></i>
+                <p>Aucun bien ne correspond à vos critères de recherche</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réservation Section -->
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Réservez Votre Logement</h2>
+                <p>Simple, rapide et efficace - Trouvez votre logement idéal en quelques clics</p>
+            </div>
+            
+            <div class="reservation-content">
+                <div class="reservation-form">
+                    <form class="booking-form" id="reservation-form">
+                        <div class="form-header">
+                            <h3>Démarrer votre réservation</h3>
+                            <p>Remplissez ce formulaire pour réserver votre logement</p>
+                        </div>
+                        
+                        <div class="form-group" id="bien-selection-group" style="display: none;">
+                            <label>Bien sélectionné</label>
+                            <input type="text" class="form-input" id="selected-bien" readonly>
+                            <input type="hidden" id="selected-bien-id">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Type de logement</label>
+                                <select class="form-input" id="type-logement" required>
+                                    <option value="">Sélectionnez...</option>
+                                    <option value="studio">Studio</option>
+                                    <option value="f1">T1</option>
+                                    <option value="f2">T2</option>
+                                    <option value="f3">T3</option>
+                                    <option value="f4+">T4 et plus</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Durée de location</label>
+                                <select class="form-input" id="duree-location" required>
+                                    <option value="">Sélectionnez...</option>
+                                    <option value="courte">Courte durée (1-3 mois)</option>
+                                    <option value="moyenne">Moyenne durée (3-12 mois)</option>
+                                    <option value="longue">Longue durée (12+ mois)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Date de début souhaitée</label>
+                                <input type="date" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Budget mensuel (CFA)</label>
+                                <input type="number" class="form-input" placeholder="Ex: 150000" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nom complet</label>
+                                <input type="text" class="form-input" placeholder="Votre nom et prénom" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" class="form-input" placeholder="votre@email.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Téléphone</label>
+                                <input type="tel" class="form-input" placeholder="+228 XX XX XX XX" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Zone géographique souhaitée</label>
+                                <select class="form-input" required>
+                                    <option value="">Sélectionnez...</option>
+                                    <option value="centre-ville">Centre-ville Lomé</option>
+                                    <option value="quartier-affaires">Quartier des Affaires</option>
+                                    <option value="residentiel">Zone résidentielle</option>
+                                    <option value="banlieue">Banlieue de Lomé</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Message additionnel (optionnel)</label>
+                            <textarea class="form-textarea" placeholder="Précisez vos besoins spécifiques..."></textarea>
+                        </div>
+                        
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="newsletter" checked>
+                            <label for="newsletter">
+                                Je souhaite recevoir les offres exclusives de LogiLock Imo
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full btn-large">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer ma demande de réservation
+                        </button>
+                        
+                        <div class="form-mentions">
+                            <p>
+                                <i class="fas fa-lock"></i>
+                                Vos informations sont sécurisées et confidentielles. 
+                                Nous vous contacterons sous 24h pour valider votre demande.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="reservation-info">
+                    <div class="info-container">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h4>Réponse Rapide</h4>
+                            <p>Nous vous contactons sous 24h pour discuter de votre projet</p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h4>Recherche Personnalisée</h4>
+                            <p>Nous trouvons le logement parfait selon vos critères</p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h4>Accompagnement Complet</h4>
+                            <p>De la visite à la signature, nous sommes à vos côtés</p>
+                        </div>
+                        
+                        <div class="testimonial">
+                            <div class="testimonial-content">
+                                <p>
+                                    "Service exceptionnel ! J'ai trouvé mon appartement meublé 
+                                    parfait en moins d'une semaine. Professionnel et efficace."
+                                </p>
+                                <div class="testimonial-author">
+                                    <img src="https://picsum.photos/seed/author1/50/50.jpg" alt="Client">
+                                    <div>
+                                        <strong>M. Konaté</strong>
+                                        <span>Client satisfait</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contactez-Nous</h2>
+                <p>Notre équipe est à votre disposition pour répondre à toutes vos questions</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Entrons en Contact</h3>
+                    <p>
+                        Parlez-nous de votre projet immobilier. Nos experts sont disponibles 
+                        pour vous conseiller et vous accompagner dans votre démarche.
+                    </p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Adresse</h4>
+                                <p>123 Avenue de la Paix<br>Quartier des Affaires, Lomé</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Téléphone</h4>
+                                <a href="tel:+22812345678">+228 12 34 56 78</a>
+                                <a href="tel:+22887654321">+228 87 65 43 21</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:contact@logilock-imo.com">contact@logilock-imo.com</a>
+                                <a href="mailto:info@logilock-imo.com">info@logilock-imo.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Horaires d'ouverture</h4>
+                                <p>Lun - Ven: 8h00 - 18h00<br>Samedi: 9h00 - 13h00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h4>Suivez-nous</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Formulaire de Contact</h3>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" class="form-input" placeholder="Votre nom" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-input" placeholder="Votre email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select class="form-input" required>
+                                <option value="">Type de demande</option>
+                                <option value="location">Location</option>
+                                <option value="achat">Achat</option>
+                                <option value="vente">Vente</option>
+                                <option value="syndic">Syndic</option>
+                                <option value="evaluation">Évaluation</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" class="form-input" placeholder="+228 XX XX XX XX" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea class="form-textarea" placeholder="Votre message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.svg" alt="LogiLoc Imo" class="footer-logo-img">
+                    <p>Votre partenaire immobilier de confiance pour des solutions complètes et professionnelles.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="footer-social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="footer-social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer-social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Location meublée</a></li>
+                            <li><a href="#services">Transaction immobilière</a></li>
+                            <li><a href="#services">Syndic de copropriété</a></li>
+                            <li><a href="#services">Évaluation immobilière</a></li>
+                            <li><a href="#services">Promotion immobilière</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Services Complémentaires</h4>
+                        <ul>
+                            <li><a href="#activites">Conciergerie</a></li>
+                            <li><a href="#activites">Courtage en financement</a></li>
+                            <li><a href="#activites">Maintenance technique</a></li>
+                            <li><a href="#activites">Gestion locative</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Entreprise</h4>
+                        <ul>
+                            <li><a href="#">À propos</a></li>
+                            <li><a href="#">Notre équipe</a></li>
+                            <li><a href="#">Références</a></li>
+                            <li><a href="#">Carrières</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Légal</h4>
+                        <ul>
+                            <li><a href="#">Mentions légales</a></li>
+                            <li><a href="#">CGU</a></li>
+                            <li><a href="#">Politique de confidentialité</a></li>
+                            <li><a href="#">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 LogiLoc Imo. Tous droits réservés.</p>
+                <p>Solutions immobilières complètes - Location, Transaction, Syndic, Évaluation, Promotion</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
